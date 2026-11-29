@@ -13,6 +13,20 @@
                     "Description": "osu! for iOS"
                 }
             ]
+        },
+        {
+            "Name": "ALink Pro",
+            "Description": "Remote control for a TrollStore-compatible target iPhone from ALink Remote or an invited HTTPS browser. Publisher-tested on iPhone 13 Pro Max with iOS 15.4.1; declared iOS 14 support has not been tested on a physical device. Online activation is required; LAN and USB work offline only while the device license is valid. Current free activation claims end on 2026-12-24 at 03:46:25 UTC. Optional Firebase usage and crash reporting starts after confirmation if left enabled and can be disabled. Official site: https://alinkgram.com/pro/",
+            "Developer": "ALink Team",
+            "Icon": "https://alinkgram.com/assets/img/pro/pro-icon-128.webp",
+            "Screenshot": [],
+            "Releases": [
+                {
+                    "Version": "1.0.1 (245)",
+                    "URL": "https://alinkgram.com/downloads/ALink-Pro-1.0.1-build245.tipa",
+                    "Description": "Official publisher build 245 for TrollStore-compatible iPhones. Current free-claim campaign ends 2026-12-24 03:46:25 UTC; online activation and device-license validity apply. No universal iOS or MineekStore installation compatibility is claimed."
+                }
+            ]
         }
     ]
 }
